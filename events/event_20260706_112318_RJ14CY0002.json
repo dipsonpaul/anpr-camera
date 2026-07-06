@@ -1,0 +1,44 @@
+{
+    "data": {
+        "dev_net_info": [
+            {
+                "device_name": "OPT-RY-2MD-3630-AI-WDR-60F",
+                "mac": "38-24-F1-11-29-99",
+                "ip": "192.168.0.178",
+                "phy": "eth0",
+                "ChannelName": "testing"
+            }
+        ],
+        "ai_snap_picture": {
+            "PlateInfo": [
+                {
+                    "Id": "",
+                    "GrpId": 3,
+                    "SnapId": "RJ14CY0002",
+                    "Type": 10,
+                    "StrChn": "CH1",
+                    "StartTime": 1783317194,
+                    "EndTime": 1783317197,
+                    "BgImgWidth": 640,
+                    "BgImgHeight": 352,
+                    "Chn": 0,
+                    "Sex": 0,
+                    "PlateColor": 0,
+                    "CarBrand": "",
+                    "CarType": "",
+                    "Owner": "",
+                    "IdCode": "",
+                    "Job": "",
+                    "Phone": "",
+                    "Domicile": "",
+                    "Remark": "",
+                    "ImageAllInfo": "GAAAAAEAAAAFAAAAAAAAAAAAAAAAAAAAeAAAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAAAAAAAAAAAAGgAHBgU1DgAaAAcGBTURAAAABwJXAAAABACAAAsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAUkoxNENZMDAwMgAA",
+                    "PlateImg": "events/images/PlateImg_20260706_112318_75db.jpg",
+                    "BgImg": "events/images/BgImg_20260706_112318_e7d4.jpg"
+                }
+            ]
+        },
+        "subscribe_id": 1,
+        "data_pos": 117
+    }
+}

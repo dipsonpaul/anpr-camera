@@ -1,0 +1,48 @@
+{
+    "data": {
+        "dev_net_info": [
+            {
+                "device_name": "OPT-RY-2MD-3630-AI-WDR-60F",
+                "mac": "38-24-F1-11-29-99",
+                "ip": "192.168.0.178",
+                "phy": "eth0",
+                "ChannelName": "testing"
+            }
+        ],
+        "alarm_list": [
+            {
+                "time": "2026-07-06T05:53:15Z+00:00",
+                "channel_alarm": [
+                    {
+                        "int_alarm": {
+                            "alarm_val": true,
+                            "int_subtype": "lpd"
+                        },
+                        "int_alarm_ex": [
+                            {
+                                "alarm_val": true,
+                                "int_subtype": "lpd",
+                                "take_alarm_snap": 159
+                            }
+                        ],
+                        "channel": "CH1",
+                        "record_flag": {
+                            "s": "G"
+                        }
+                    }
+                ]
+            }
+        ],
+        "alarm_snap_data": [
+            {
+                "channel": "CH1",
+                "img_id": 159,
+                "img_encode": "base64",
+                "img_format": "image/jpeg",
+                "img_data": "events/images/img_data_20260706_112316_44a3.jpg"
+            }
+        ],
+        "subscribe_id": 1,
+        "data_pos": 116
+    }
+}
